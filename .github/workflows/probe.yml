@@ -1,0 +1,3 @@
+name: probe
+on:/n  workflow_dispatch:/njobs:/n  mac:/n    runs-on: macos-latest
+    steps:/n      - run: echo mac ok
